@@ -8861,8 +8861,9 @@ globalStaticHash = globalStaticHash + 1;
 
 var $starter;function Start(){
 $starter = new quorum_WebEditor_BlockEditor_();
-$starter.Main();
+var $finished = $starter.Main();
 OuTpUt_$tRiNg_;
+return $finished;
 }
 function Stop(){
    var manager = new quorum_Libraries_Game_GameStateManager_();
